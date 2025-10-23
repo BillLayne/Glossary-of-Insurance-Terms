@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete glossary of auto insurance and auto accident terms - Bill Layne Insurance Agency">
+    <title>Auto Insurance Glossary | Bill Layne Insurance</title>
+    
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-blue: #2563eb;
+            --primary-blue-dark: #1d4ed8;
+            --accent-green: #10b981;
+            --accent-orange: #f97316;
+            --text-gray: #1e293b;
+            --text-gray-secondary: #64748b;
+            --text-light: #94a3b8;
+            --bg-light: #f9fafb;
+            --white: #ffffff;
+            --border-light: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: var(--text-gray);
+            background-color: var(--bg-light);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-dark) 100%);
+            color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .header p {
+            font-size: 1rem;
+            opacity: 0.95;
+            margin-bottom: 20px;
+        }
+
+        .header .agency-info {
+            font-size: 0.95rem;
+            margin-top: 15px;
+        }
+
+        .header .phone {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 15px 0;
+            letter-spacing: 0.5px;
+        }
+
+        /* Search Box */
+        .search-container {
+            background: var(--white);
+            padding: 30px 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .search-box {
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 15px 50px 15px 20px;
+            font-size: 1rem;
+            border: 2px solid var(--border-light);
+            border-radius: 12px;
+            font-family: 'Inter', sans-serif;
+            transition: border-color 0.3s;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+        }
+
+        .search-icon {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.2rem;
+            color: var(--text-light);
+        }
+
+        /* Alphabet Navigation */
+        .alphabet-nav {
+            background: var(--white);
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .alphabet-nav-inner {
+            display: flex;
+            gap: 8px;
+            min-width: min-content;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .alphabet-nav a {
+            display: inline-block;
+            padding: 8px 12px;
+            background: var(--bg-light);
+            color: var(--primary-blue);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+            min-width: 40px;
+            text-align: center;
+        }
+
+        .alphabet-nav a:hover {
+            background: var(--primary-blue);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* Main Content */
+        .main-content {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 30px 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .intro-section {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid var(--border-light);
+        }
+
+        .intro-section h2 {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--text-gray);
+            margin-bottom: 15px;
+        }
+
+        .intro-section p {
+            font-size: 1rem;
+            color: var(--text-gray-secondary);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Letter Section */
+        .letter-section {
+            margin-bottom: 50px;
+        }
+
+        .letter-heading {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--primary-blue);
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid var(--primary-blue);
+        }
+
+        /* Term Card */
+        .term-card {
+            margin-bottom: 30px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .term-card:last-child {
+            border-bottom: none;
+        }
+
+        .term-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-gray);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .term-icon {
+            font-size: 1.1rem;
+        }
+
+        .term-definition {
+            font-size: 1rem;
+            color: var(--text-gray-secondary);
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+
+        .term-example {
+            background: var(--bg-light);
+            padding: 15px;
+            border-left: 4px solid var(--accent-green);
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .term-example strong {
+            color: var(--text-gray);
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .term-example p {
+            font-size: 0.95rem;
+            color: var(--text-gray-secondary);
+            margin: 0;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-dark) 100%);
+            color: var(--white);
+            padding: 40px 20px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .cta-section h2 {
+            font-size: 1.75rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            font-size: 1rem;
+            margin-bottom: 25px;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s;
+            min-width: 200px;
+        }
+
+        .btn-primary {
+            background: var(--white);
+            color: var(--primary-blue);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255,255,255,0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary-blue);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--text-gray);
+            color: var(--white);
+            padding: 40px 20px 30px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            margin-bottom: 20px;
+        }
+
+        .footer-logo img {
+            max-width: 200px;
+            height: auto;
+        }
+
+        .footer-info {
+            margin-bottom: 20px;
+        }
+
+        .footer-info p {
+            margin: 5px 0;
+            font-size: 0.95rem;
+        }
+
+        .footer-phone {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-green);
+            margin: 15px 0;
+        }
+
+        .footer-copyright {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.75rem;
+            }
+
+            .header .phone {
+                font-size: 1.25rem;
+            }
+
+            .letter-heading {
+                font-size: 1.5rem;
+            }
+
+            .term-title {
+                font-size: 1.1rem;
+            }
+
+            .term-definition {
+                font-size: 0.95rem;
+            }
+
+            .btn {
+                min-width: 100%;
+            }
+
+            .cta-section h2 {
+                font-size: 1.5rem;
+            }
+
+            .intro-section h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header {
+                padding: 30px 15px;
+            }
+
+            .header h1 {
+                font-size: 1.5rem;
+            }
+
+            .main-content {
+                padding: 20px 15px;
+            }
+
+            .search-box input {
+                font-size: 0.95rem;
+                padding: 12px 45px 12px 15px;
+            }
+
+            .alphabet-nav {
+                padding: 15px;
+            }
+
+            .alphabet-nav a {
+                padding: 6px 10px;
+                font-size: 0.9rem;
+                min-width: 35px;
+            }
+        }
+
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* No Results Message */
+        .no-results {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-gray-secondary);
+            display: none;
+        }
+
+        .no-results.show {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="container">
+            <h1>📚 Auto Insurance Glossary</h1>
+            <p>Your complete guide to understanding auto insurance and accident terms</p>
+            <div class="agency-info">
+                <strong>Bill Layne Insurance Agency</strong>
+            </div>
+            <div class="phone">☎️ 336-835-1993</div>
+        </div>
+    </div>
+
+    <!-- Search Box -->
+    <div class="search-container">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search for any insurance term..." autocomplete="off">
+                <span class="search-icon">🔍</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alphabet Navigation -->
+    <div class="container">
+        <div class="alphabet-nav">
+            <div class="alphabet-nav-inner">
+                <a href="#A">A</a>
+                <a href="#B">B</a>
+                <a href="#C">C</a>
+                <a href="#D">D</a>
+                <a href="#E">E</a>
+                <a href="#F">F</a>
+                <a href="#G">G</a>
+                <a href="#H">H</a>
+                <a href="#I">I</a>
+                <a href="#L">L</a>
+                <a href="#M">M</a>
+                <a href="#N">N</a>
+                <a href="#O">O</a>
+                <a href="#P">P</a>
+                <a href="#R">R</a>
+                <a href="#S">S</a>
+                <a href="#T">T</a>
+                <a href="#U">U</a>
+                <a href="#V">V</a>
+                <a href="#W">W</a>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Introduction -->
+            <div class="intro-section">
+                <h2>Understanding Auto Insurance Made Simple</h2>
+                <p>Navigate the complex world of auto insurance with confidence. This comprehensive glossary explains every term you need to know about car insurance, accidents, claims, and coverage options.</p>
+            </div>
+
+            <!-- A Section -->
+            <div class="letter-section" id="A">
+                <h2 class="letter-heading">A</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🛡️</span> Actual Cash Value (ACV)</h3>
+                    <p class="term-definition">The current market value of your vehicle, calculated as the replacement cost minus depreciation. This is the amount your insurance company will pay if your car is totaled or stolen.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>If you bought your car for $25,000 three years ago, but it's now worth $18,000 due to depreciation, the ACV is $18,000.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">💰</span> Adjuster</h3>
+                    <p class="term-definition">An insurance company representative who investigates claims, assesses damages, and determines how much the insurance company should pay for a covered loss.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>After your accident, an adjuster will inspect your vehicle, review the police report, and calculate the repair costs.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">⚡</span> At-Fault Accident</h3>
+                    <p class="term-definition">An accident where you are determined to be responsible for causing the collision. Being at-fault typically results in increased insurance premiums.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>If you rear-end another vehicle because you weren't paying attention, you would be considered at-fault for the accident.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚗</span> Auto Insurance Policy</h3>
+                    <p class="term-definition">A contract between you and an insurance company that provides financial protection against losses resulting from accidents, theft, or other vehicle-related incidents.</p>
+                </div>
+            </div>
+
+            <!-- B Section -->
+            <div class="letter-section" id="B">
+                <h2 class="letter-heading">B</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🩹</span> Bodily Injury Liability (BI)</h3>
+                    <p class="term-definition">Coverage that pays for injuries you cause to other people in an accident. This includes medical bills, lost wages, pain and suffering, and legal fees if you're sued.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>If you have $100,000/$300,000 BI coverage and you injure someone in an accident, your insurance will pay up to $100,000 per person and $300,000 total per accident.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">📋</span> Binder</h3>
+                    <p class="term-definition">A temporary insurance contract that provides immediate coverage while your formal policy is being processed. Usually valid for 30-90 days.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚨</span> Black Box / Telematics</h3>
+                    <p class="term-definition">A device installed in your vehicle or a smartphone app that monitors your driving habits. Safe driving can result in insurance discounts.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>Your insurance company offers a 30% discount if you install their telematics device and demonstrate safe driving for 6 months.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- C Section -->
+            <div class="letter-section" id="C">
+                <h2 class="letter-heading">C</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">📄</span> Claim</h3>
+                    <p class="term-definition">A formal request to your insurance company for payment after an accident, theft, or other covered loss. You must file a claim to receive benefits from your policy.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🤝</span> Collision Coverage</h3>
+                    <p class="term-definition">Insurance that pays to repair or replace your vehicle if it's damaged in a collision with another vehicle or object, regardless of who is at fault.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>You accidentally hit a guardrail. Collision coverage will pay to repair your car, minus your deductible.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🌐</span> Comprehensive Coverage</h3>
+                    <p class="term-definition">Insurance that covers damage to your vehicle from non-collision events such as theft, vandalism, fire, weather, falling objects, or animal strikes.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>A hailstorm damages your car's roof and hood. Comprehensive coverage will pay for repairs, minus your deductible.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">💵</span> Coverage Limits</h3>
+                    <p class="term-definition">The maximum amount your insurance company will pay for a covered loss. Limits are typically expressed as three numbers (e.g., 100/300/100).</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>100/300/100 means: $100k per person for injuries, $300k per accident for injuries, and $100k for property damage.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- D Section -->
+            <div class="letter-section" id="D">
+                <h2 class="letter-heading">D</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">💸</span> Deductible</h3>
+                    <p class="term-definition">The amount you must pay out-of-pocket before your insurance coverage kicks in. Higher deductibles typically mean lower premiums.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>If you have a $500 deductible and $3,000 in repairs, you pay $500 and insurance pays $2,500.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">📉</span> Depreciation</h3>
+                    <p class="term-definition">The decrease in your vehicle's value over time due to age, wear and tear, and mileage. Affects the actual cash value in total loss situations.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">❌</span> Diminished Value</h3>
+                    <p class="term-definition">The reduction in a vehicle's resale value after it has been in an accident, even if properly repaired. Some states allow you to claim this from the at-fault party.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>Your car was worth $20,000 before an accident. After repairs, it's only worth $17,000 due to its accident history.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚫</span> DUI/DWI</h3>
+                    <p class="term-definition">Driving Under the Influence or Driving While Intoxicated. A DUI/DWI conviction typically results in significantly higher insurance rates or policy cancellation.</p>
+                </div>
+            </div>
+
+            <!-- E Section -->
+            <div class="letter-section" id="E">
+                <h2 class="letter-heading">E</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🆘</span> Emergency Road Service</h3>
+                    <p class="term-definition">Optional coverage that pays for roadside assistance services like towing, jump-starts, flat tire changes, lockout service, and fuel delivery.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">📊</span> Experience Rating</h3>
+                    <p class="term-definition">Your insurance company's assessment of your risk level based on your driving history, claims, and other factors. Affects your premium rates.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚫</span> Exclusions</h3>
+                    <p class="term-definition">Specific situations or conditions that are not covered by your insurance policy. Always listed in your policy documents.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>Most policies exclude coverage for intentional damage, using your car for commercial purposes, or racing.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- F Section -->
+            <div class="letter-section" id="F">
+                <h2 class="letter-heading">F</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">⚖️</span> Fault Determination</h3>
+                    <p class="term-definition">The process of determining who is responsible for causing an accident. May be based on police reports, witness statements, and state traffic laws.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🎯</span> First-Party Claim</h3>
+                    <p class="term-definition">A claim you file with your own insurance company for damages to your vehicle or injuries, using your collision, comprehensive, or personal injury protection coverage.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">💳</span> Full Coverage</h3>
+                    <p class="term-definition">A common term (not an official insurance term) referring to a policy that includes liability, collision, and comprehensive coverage.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>"Full coverage" typically means you have protection for damage to your car, damage to others' property, and injuries.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- G Section -->
+            <div class="letter-section" id="G">
+                <h2 class="letter-heading">G</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🎁</span> Gap Insurance</h3>
+                    <p class="term-definition">Coverage that pays the difference between what you owe on your car loan and the car's actual cash value if it's totaled. Particularly important for new cars.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>You owe $25,000 on your loan, but your totaled car is worth only $20,000. Gap insurance covers the $5,000 difference.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚗</span> Glass Coverage</h3>
+                    <p class="term-definition">Protection for damage to your vehicle's windows, windshield, and mirrors. Often included in comprehensive coverage, sometimes with no deductible.</p>
+                </div>
+            </div>
+
+            <!-- H Section -->
+            <div class="letter-section" id="H">
+                <h2 class="letter-heading">H</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🏥</span> Hit and Run</h3>
+                    <p class="term-definition">An accident where the at-fault driver leaves the scene without providing information or assistance. Uninsured motorist coverage typically applies.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🌀</span> Hurricane Deductible</h3>
+                    <p class="term-definition">A special deductible that applies to vehicle damage caused by hurricanes. Usually higher than your standard comprehensive deductible.</p>
+                </div>
+            </div>
+
+            <!-- I Section -->
+            <div class="letter-section" id="I">
+                <h2 class="letter-heading">I</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚫</span> Insurance Fraud</h3>
+                    <p class="term-definition">Intentionally deceiving an insurance company for financial gain. Examples include staging accidents, exaggerating damages, or lying on applications.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🔗</span> Insured</h3>
+                    <p class="term-definition">The person or entity covered by the insurance policy. Can also refer to your vehicle being covered.</p>
+                </div>
+            </div>
+
+            <!-- L Section -->
+            <div class="letter-section" id="L">
+                <h2 class="letter-heading">L</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">⚖️</span> Liability Coverage</h3>
+                    <p class="term-definition">Insurance that covers damage or injuries you cause to others. Required by law in most states. Includes both bodily injury and property damage liability.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>If you cause an accident, liability coverage pays for the other driver's medical bills and vehicle repairs.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">📉</span> Lapse in Coverage</h3>
+                    <p class="term-definition">A period when you don't have active insurance. Can result from non-payment or cancellation. Leads to higher future rates and legal penalties.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🧾</span> Loss of Use Coverage</h3>
+                    <p class="term-definition">Also called rental reimbursement. Pays for a rental car while your vehicle is being repaired after a covered claim.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>Your policy includes $40/day rental coverage for up to 30 days while your car is in the shop.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- M Section -->
+            <div class="letter-section" id="M">
+                <h2 class="letter-heading">M</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🏥</span> Medical Payments Coverage (MedPay)</h3>
+                    <p class="term-definition">Coverage that pays medical expenses for you and your passengers after an accident, regardless of who is at fault. No deductible applies.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>With $5,000 MedPay, your insurance covers emergency room visits, ambulance rides, and follow-up care after any accident.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚚</span> Moving Violation</h3>
+                    <p class="term-definition">A traffic offense committed while your vehicle is in motion, such as speeding, running a red light, or reckless driving. Can increase your insurance rates.</p>
+                </div>
+            </div>
+
+            <!-- N Section -->
+            <div class="letter-section" id="N">
+                <h2 class="letter-heading">N</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🆕</span> Named Insured</h3>
+                    <p class="term-definition">The person or people specifically listed on the insurance policy. Usually has broader coverage rights than additional drivers.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚫</span> No-Fault Insurance</h3>
+                    <p class="term-definition">A system used in some states where each driver's insurance company pays for their own policyholder's damages, regardless of who caused the accident.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>In a no-fault state, your insurance pays for your medical bills even if the other driver caused the accident.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🏆</span> Non-Renewal</h3>
+                    <p class="term-definition">When your insurance company decides not to continue your policy beyond its expiration date. Different from cancellation, which happens mid-term.</p>
+                </div>
+            </div>
+
+            <!-- O Section -->
+            <div class="letter-section" id="O">
+                <h2 class="letter-heading">O</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🏢</span> OEM Parts</h3>
+                    <p class="term-definition">Original Equipment Manufacturer parts - components made by your vehicle's manufacturer. Generally more expensive but guaranteed to fit and function properly.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">👤</span> Omnibus Clause</h3>
+                    <p class="term-definition">A policy provision that extends coverage to anyone driving your car with your permission, not just those named on the policy.</p>
+                </div>
+            </div>
+
+            <!-- P Section -->
+            <div class="letter-section" id="P">
+                <h2 class="letter-heading">P</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🩺</span> Personal Injury Protection (PIP)</h3>
+                    <p class="term-definition">Coverage that pays for medical expenses, lost wages, and other costs for you and your passengers after an accident, regardless of fault. Required in some states.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>PIP covers your medical bills, rehabilitation costs, and even childcare expenses if you're injured in an accident.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">💰</span> Premium</h3>
+                    <p class="term-definition">The amount you pay for your insurance coverage, typically monthly or every six months. Based on your risk factors, coverage levels, and driving history.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🏢</span> Property Damage Liability (PD)</h3>
+                    <p class="term-definition">Coverage that pays for damage you cause to other people's property in an accident, including vehicles, buildings, fences, or other structures.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>You accidentally crash into someone's mailbox and fence. Property damage liability covers the repair costs.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">📋</span> Proof of Insurance</h3>
+                    <p class="term-definition">Documentation showing you have active auto insurance coverage. Usually an ID card you must carry in your vehicle and show to police if requested.</p>
+                </div>
+            </div>
+
+            <!-- R Section -->
+            <div class="letter-section" id="R">
+                <h2 class="letter-heading">R</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚗</span> Rental Reimbursement</h3>
+                    <p class="term-definition">Optional coverage that pays for a rental car while your vehicle is being repaired or replaced after a covered loss.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>Your collision coverage includes $30/day for up to 30 days of rental car expenses.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🔄</span> Replacement Cost</h3>
+                    <p class="term-definition">The amount it would cost to replace your vehicle with a similar one at current market prices, without deducting for depreciation.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚨</span> Rideshare Coverage</h3>
+                    <p class="term-definition">Special insurance required if you drive for Uber, Lyft, or similar services. Fills gaps between personal auto insurance and the rideshare company's coverage.</p>
+                </div>
+            </div>
+
+            <!-- S Section -->
+            <div class="letter-section" id="S">
+                <h2 class="letter-heading">S</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">💲</span> Salvage Title</h3>
+                    <p class="term-definition">A title given to a vehicle that has been declared a total loss by an insurance company. These vehicles can be difficult or expensive to insure.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🎯</span> Subrogation</h3>
+                    <p class="term-definition">The process where your insurance company seeks reimbursement from the at-fault party's insurance after paying your claim.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>Your insurance pays for your repairs, then pursues the other driver's insurance to recover those costs.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🛡️</span> SR-22</h3>
+                    <p class="term-definition">A certificate proving you carry the state-required minimum insurance. Often required after serious violations like DUI, driving without insurance, or multiple accidents.</p>
+                </div>
+            </div>
+
+            <!-- T Section -->
+            <div class="letter-section" id="T">
+                <h2 class="letter-heading">T</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🎯</span> Third-Party Claim</h3>
+                    <p class="term-definition">A claim filed against another person's insurance company when they are at fault for damage or injury to you.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">💥</span> Total Loss</h3>
+                    <p class="term-definition">When the cost to repair your vehicle exceeds a certain percentage (usually 70-80%) of its actual cash value, or when the vehicle cannot be safely repaired.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>Your car is worth $10,000, but repairs would cost $8,500. The insurance company declares it a total loss.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚜</span> Towing Coverage</h3>
+                    <p class="term-definition">Insurance that pays for towing services if your vehicle breaks down or is disabled. Often part of roadside assistance coverage.</p>
+                </div>
+            </div>
+
+            <!-- U Section -->
+            <div class="letter-section" id="U">
+                <h2 class="letter-heading">U</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">👥</span> Umbrella Policy</h3>
+                    <p class="term-definition">Additional liability coverage that goes beyond the limits of your auto, home, or other policies. Provides extra protection against major claims and lawsuits.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>Your auto policy has $300,000 liability, but a lawsuit seeks $1 million. An umbrella policy covers the difference.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚫</span> Underinsured Motorist Coverage (UIM)</h3>
+                    <p class="term-definition">Protection when the at-fault driver has insurance but not enough to cover your damages. Pays the difference between their coverage and your actual losses.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>The at-fault driver has $25,000 coverage, but your injuries cost $75,000. UIM covers the $50,000 gap.</p>
+                    </div>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚗</span> Uninsured Motorist Coverage (UM)</h3>
+                    <p class="term-definition">Insurance that protects you if you're hit by a driver with no insurance or in a hit-and-run accident. Required in many states.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>An uninsured driver causes an accident that injures you. Your UM coverage pays for your medical bills and vehicle damage.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- V Section -->
+            <div class="letter-section" id="V">
+                <h2 class="letter-heading">V</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">📊</span> Vehicle Identification Number (VIN)</h3>
+                    <p class="term-definition">A unique 17-character code assigned to every vehicle. Used by insurance companies to identify your specific vehicle and assess risk factors.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">🚨</span> Vicarious Liability</h3>
+                    <p class="term-definition">Legal responsibility for damages caused by someone driving your vehicle with your permission, even if you weren't in the car.</p>
+                </div>
+            </div>
+
+            <!-- W Section -->
+            <div class="letter-section" id="W">
+                <h2 class="letter-heading">W</h2>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">⏳</span> Waiting Period</h3>
+                    <p class="term-definition">The time between when you purchase insurance and when certain coverage becomes active. Most auto insurance has no waiting period, but some endorsements might.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">📝</span> Waiver</h3>
+                    <p class="term-definition">A document where you voluntarily give up certain rights or coverage options. For example, waiving rental car coverage or declining certain protections.</p>
+                </div>
+
+                <div class="term-card">
+                    <h3 class="term-title"><span class="term-icon">💰</span> Windshield Coverage</h3>
+                    <p class="term-definition">Specific coverage for windshield repair or replacement, often included in comprehensive coverage. Some states require zero-deductible windshield coverage.</p>
+                    <div class="term-example">
+                        <strong>Example:</strong>
+                        <p>A rock chips your windshield. In some states, you can get it repaired at no cost under windshield coverage.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- No Results Message -->
+            <div class="no-results" id="noResults">
+                <h3>🔍 No results found</h3>
+                <p>Try searching with different terms or browse by letter above.</p>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section">
+            <h2>Have Questions About Your Coverage?</h2>
+            <p>Our experienced agents are here to help you understand your policy and find the right coverage for your needs.</p>
+            <div class="cta-buttons">
+                <a href="tel:336-835-1993" class="btn btn-primary">📞 Call 336-835-1993</a>
+                <a href="mailto:Save@BillLayneInsurance.com" class="btn btn-secondary">✉️ Email Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                <img src="https://i.imgur.com/Z5MxmKE.png" alt="Bill Layne Insurance Agency">
+            </div>
+            <div class="footer-info">
+                <p><strong>Bill Layne Insurance Agency</strong></p>
+                <p>1283 N Bridge St</p>
+                <p>Elkin NC 28621</p>
+            </div>
+            <div class="footer-phone">☎️ 336-835-1993</div>
+            <div class="footer-info">
+                <p>📧 Save@BillLayneInsurance.com</p>
+                <p>🌐 www.BillLayneInsurance.com</p>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 Bill Layne Insurance Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Search Functionality -->
+    <script>
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        const termCards = document.querySelectorAll('.term-card');
+        const letterSections = document.querySelectorAll('.letter-section');
+        const noResults = document.getElementById('noResults');
+
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase().trim();
+            let hasResults = false;
+
+            if (searchTerm === '') {
+                // Show all terms if search is empty
+                termCards.forEach(card => {
+                    card.style.display = 'block';
+                });
+                letterSections.forEach(section => {
+                    section.style.display = 'block';
+                });
+                noResults.classList.remove('show');
+                return;
+            }
+
+            // Search through terms
+            letterSections.forEach(section => {
+                let sectionHasResults = false;
+                const cards = section.querySelectorAll('.term-card');
+                
+                cards.forEach(card => {
+                    const title = card.querySelector('.term-title').textContent.toLowerCase();
+                    const definition = card.querySelector('.term-definition').textContent.toLowerCase();
+                    
+                    if (title.includes(searchTerm) || definition.includes(searchTerm)) {
+                        card.style.display = 'block';
+                        sectionHasResults = true;
+                        hasResults = true;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+
+                // Show/hide entire section based on results
+                section.style.display = sectionHasResults ? 'block' : 'none';
+            });
+
+            // Show/hide no results message
+            if (hasResults) {
+                noResults.classList.remove('show');
+            } else {
+                noResults.classList.add('show');
+            }
+        });
+
+        // Smooth scroll with offset for fixed elements
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 20;
+                    const targetPosition = target.offsetTop - offset;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
